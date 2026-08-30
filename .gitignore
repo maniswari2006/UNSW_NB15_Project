@@ -1,0 +1,14 @@
+# PyCharm
+.idea/
+
+# Virtual Environment
+.venv/
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Dataset files
+data/
+processed_data/
